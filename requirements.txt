@@ -1,0 +1,8 @@
+# For Instagram downloading
+yt-dlp
+
+# For local transcription (Whisper)
+openai-whisper
+torch
+
+requests
